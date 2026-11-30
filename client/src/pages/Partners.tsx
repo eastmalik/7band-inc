@@ -33,7 +33,6 @@ const benefits = [
   "Sponsorship recognition",
   "Shared impact reporting",
   "Community visibility and goodwill",
-  "Tax-deductible contributions",
 ];
 
 export default function Partners() {
