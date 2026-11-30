@@ -6,7 +6,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Heart, Building2, Gift, RefreshCw, Users, BookOpen, CheckCircle } from "lucide-react";
+import { Heart, Building2, RefreshCw, Users, BookOpen, CheckCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { toast } from "sonner";
@@ -26,7 +26,6 @@ const waysToGive = [
   { icon: Heart, title: "One-Time Gift", desc: "Make a single donation of any amount to support our programs and community impact." },
   { icon: RefreshCw, title: "Monthly Giving", desc: "Become a sustaining donor with a recurring monthly gift that provides reliable support." },
   { icon: Building2, title: "Corporate Sponsorship", desc: "Partner with us as a corporate sponsor and demonstrate your commitment to community." },
-  { icon: Gift, title: "Employer Matching", desc: "Double your impact — check if your employer matches charitable contributions." },
   { icon: Users, title: "In-Kind Donations", desc: "Donate goods, services, or expertise that directly support our programs." },
   { icon: BookOpen, title: "Planned Giving", desc: "Include 7Band Inc. in your estate plans to create a lasting legacy of impact." },
 ];
@@ -137,7 +136,7 @@ export default function Donate() {
                 Donate {frequency === "monthly" ? "Monthly" : ""} {custom ? `$${custom}` : selected ? `$${selected}` : ""}
               </Button>
               <p className="text-gray-500 text-xs text-center mt-3">
-                7Band Inc. is a 501(c)(3) nonprofit. Your donation may be tax-deductible.
+                7Band Inc. has not yet received 501(c)(3) status from the IRS, so donations are not tax-deductible at this time.
               </p>
             </div>
 
