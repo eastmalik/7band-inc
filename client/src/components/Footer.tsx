@@ -125,9 +125,9 @@ export default function Footer() {
                 <Mail className="h-3.5 w-3.5 shrink-0" />
                 info@7bandinc.org
               </a>
-              <a href="tel:+16787759800" className="flex items-center gap-2 text-white/70 hover:text-white text-sm transition-colors">
+              <a href="tel:+16783254094" className="flex items-center gap-2 text-white/70 hover:text-white text-sm transition-colors">
                 <Phone className="h-3.5 w-3.5 shrink-0" />
-                678-775-9800
+                (678) 325-4094
               </a>
             </div>
           </div>
