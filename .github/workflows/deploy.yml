@@ -40,7 +40,7 @@ jobs:
           node scripts/prerender.mjs dist/public --site https://www.7bandinc.org --llms scripts/llms-intro.md \
             / /about /programs /programs/financial-literacy /programs/entrepreneurship /programs/youth \
             /programs/workshops /programs/digital-learning /events /services /academy /donate /volunteer \
-            /partners /resources /contact
+            /partners /resources /contact /privacy /terms
           # /programs also as a folder page, in case GitHub Pages answers /programs with /programs/
           cp dist/public/programs.html dist/public/programs/index.html
       - uses: actions/upload-pages-artifact@v3
