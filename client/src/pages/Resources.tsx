@@ -15,8 +15,8 @@ const guides: { title: string; category: string; type: string; desc: string; url
   {
     title: "The American Money Tree: How Indexed Universal Life (IUL) Works",
     category: "Financial Literacy",
-    type: "Guide",
-    desc: "A visual guide to how IUL policies grow tax-free, protect your principal with a 0% floor, and give you tax-free access to cash for college, retirement, business capital, and emergencies.",
+    type: "Visual overview",
+    desc: "A one-page picture of how IUL works: the death benefit protects your family, and the cash value can earn interest tied to an index like the S&P 500, which you may borrow against while you're alive. Loans accrue interest and reduce the death benefit, and policy charges can lower your account even in a year credited 0%. Simplified; Malik's book, The American Money Tree, covers the full details and what can go wrong.",
     url: "/images/Indexed_Universal_Life_Policy_Guide_8de18451.webp",
   },
   {
