@@ -17,7 +17,7 @@ const guides: { title: string; category: string; type: string; desc: string; url
     category: "Financial Literacy",
     type: "Visual overview",
     desc: "A one-page picture of how IUL works: the death benefit protects your family, and the cash value can earn interest tied to an index like the S&P 500, which you may borrow against while you're alive. Loans accrue interest and reduce the death benefit, and policy charges can lower your account even in a year credited 0%. Simplified; Malik's book, The American Money Tree, covers the full details and what can go wrong.",
-    url: "/images/Indexed_Universal_Life_Policy_Guide_8de18451.webp",
+    url: "/images/American_Money_Tree_How_IUL_Works_2026-12.webp",
   },
   {
     title: "Wealth Protection & Growth: The Power of Cash Value Life Insurance",
