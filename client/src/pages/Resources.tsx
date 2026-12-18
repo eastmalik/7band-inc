@@ -20,18 +20,18 @@ const guides: { title: string; category: string; type: string; desc: string; url
     url: "/images/American_Money_Tree_How_IUL_Works_2026-12.webp",
   },
   {
-    title: "Wealth Protection & Growth: The Power of Cash Value Life Insurance",
+    title: "Cash Value Life Insurance: What It Can Do, and What It Costs",
     category: "Financial Literacy",
-    type: "Guide",
-    desc: "An infographic outlining the living benefits and strategic advantages of Cash Value Life Insurance — market-proof growth, tax-free access to funds, and robust asset protection.",
-    url: "/images/Cash_Value_Life_Insurance_Benefits_dbe91094.webp",
+    type: "Visual overview",
+    desc: "A one-page look at growth, getting money out, living benefits and protection, with the trade-off for each and what the policy costs. Simplified; Malik's book, The American Money Tree, covers the full details.",
+    url: "/images/Cash_Value_Life_Insurance_Can_Do_Costs_2026-12.webp",
   },
   {
     title: "Is an IUL Right for You? Weighing the Pros and Cons of Indexed Universal Life Insurance",
     category: "Financial Literacy",
-    type: "Guide",
-    desc: "A detailed breakdown of the growth and flexibility benefits of IUL — market protection with annual reset, tax-free access, and overloan protection — alongside the costs and complexity risks to consider.",
-    url: "/images/IUL_Insurance_Pros_and_Cons_37e887ac.webp",
+    type: "Visual overview",
+    desc: "The honest fit test from Chapter 2 of The American Money Tree: who IUL tends to fit, who it doesn't, the upside and the trade-offs, and why policy design decides everything.",
+    url: "/images/Is_IUL_Right_for_You_2026-12.webp",
   },
 ];
 
